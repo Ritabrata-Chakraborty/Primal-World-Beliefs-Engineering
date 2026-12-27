@@ -818,7 +818,7 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
 <header class="site-header">
   <div class="header-inner">
     <a class="wordmark" href="https://ritabrata-chakraborty.github.io/Portfolio/">Ritabrata Chakraborty<span>Paper Brief · SocArXiv</span></a>
-    <nav class="header-nav" aria-label="Page Navigation"><a href="#overview">Overview</a><a href="#questionnaire">Questionnaire</a><a href="#figures">Figures</a><a href="#citation">Citation</a></nav>
+    <nav class="header-nav" aria-label="Page Navigation"><a href="#overview">Overview</a><a href="#questionnaire">Questionnaire</a><a href="#figures">Figures</a><a href="#resources">Resources</a><a href="#citation">Citation</a></nav>
     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">Dark</button>
   </div>
 </header>
@@ -920,16 +920,9 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
   <div class="wrap">
     <div class="section-heading">
       <span class="eyebrow">Materials</span>
-      <h2>Paper, Data &amp; Code</h2>
+      <h2>Resources</h2>
     </div>
-    <div class="resources">
-      <a class="thumb" href="https://doi.org/10.31235/osf.io/c7s4b_v1"><img src="assets/paper-thumb.png" alt="First page of the paper" width="400" height="565" loading="lazy"></a>
-      <ul>
-        <li><a href="https://doi.org/10.31235/osf.io/c7s4b_v1">Preprint on SocArXiv</a> (<a href="paper.pdf">PDF Copy</a>) with supplementary material and codebook.</li>
-        <li><a href="https://github.com/Ritabrata-Chakraborty/Primal-World-Beliefs-Engineering/tree/main/Data_code_and_figures/data">De-Identified Data</a> (<i>N</i>&nbsp;=&nbsp;108).</li>
-        <li><a href="https://github.com/Ritabrata-Chakraborty/Primal-World-Beliefs-Engineering/tree/main/Data_code_and_figures/scripts">Analysis Code</a> and <a href="https://github.com/Ritabrata-Chakraborty/Primal-World-Beliefs-Engineering/tree/main/IEEE">LaTeX Source</a>.</li>
-      </ul>
-    </div>
+    <div class="resources"><a class="thumb" href="https://doi.org/10.31235/osf.io/c7s4b_v1"><img src="assets/paper-thumb.png" alt="First page of the paper" width="400" height="565" loading="lazy"></a><ul><li><a href="https://doi.org/10.31235/osf.io/c7s4b_v1">Paper on SocArXiv</a> (<a href="paper.pdf">PDF Copy</a>) — preprint, supplementary material, and codebook.</li><li><a href="https://github.com/Ritabrata-Chakraborty/Primal-World-Beliefs-Engineering/tree/main/Data_code_and_figures/data">De-Identified Data</a> (<i>N</i>&nbsp;=&nbsp;108).</li><li><a href="https://github.com/Ritabrata-Chakraborty/Primal-World-Beliefs-Engineering/tree/main/Data_code_and_figures/scripts">Analysis Code (GitHub)</a> and <a href="https://github.com/Ritabrata-Chakraborty/Primal-World-Beliefs-Engineering/tree/main/IEEE">LaTeX Source</a>.</li></ul></div>
   </div>
 </section>
 
@@ -940,7 +933,7 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
         <span class="eyebrow">Reference</span>
         <h2>Citation</h2>
       </div>
-      <button class="copy" type="button" onclick="navigator.clipboard.writeText(document.getElementById('bib').innerText).then(()=>{this.textContent='Copied';setTimeout(()=>this.textContent='Copy BibTeX',1500)})">Copy BibTeX</button>
+      <button class="copy" type="button" onclick="var pre=this.closest('section').querySelector('pre');navigator.clipboard.writeText(pre.innerText).then(function(){var b=this;b.textContent='Copied';setTimeout(function(){b.textContent='Copy BibTeX'},1500)}.bind(this))">Copy BibTeX</button>
     </div>
     <pre id="bib">@misc{chakraborty2026safeharbour,
   title     = {A Safe Harbour in a Cut-Throat World? General and Engineering-Specific
@@ -955,6 +948,15 @@ dialog.image-dialog p { font: 400 0.8125rem/1.5 var(--sans); color: var(--muted)
   </div>
 </section>
 
+<section id="license" class="page-section">
+  <div class="wrap">
+    <div class="section-heading">
+      <span class="eyebrow">Terms</span>
+      <h2>License &amp; Notes</h2>
+    </div>
+    <p class="note" style="margin-top:0"><b>License.</b> Paper, de-identified data, and figures are licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Analysis code is licensed under the MIT License.</p>
+  </div>
+</section>
 </main>
 
 <footer class="site-footer">
